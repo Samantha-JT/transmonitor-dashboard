@@ -1,0 +1,98 @@
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background: var(--surface);
+}
+
+.section {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.domainBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+  transition: background 0.12s, color 0.12s;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.domainBtn:hover {
+  background: var(--surface2);
+  color: var(--text-primary);
+}
+
+.domainBtnActive {
+  background: var(--surface2) !important;
+  color: var(--text-primary) !important;
+}
+
+.domainLabel { flex: 1; overflow: hidden; text-overflow: ellipsis; }
+
+.domainCount {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 300;
+  flex-shrink: 0;
+}
+
+.healthGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 4px 10px;
+}
+
+.healthChip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  padding: 3px 6px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: var(--surface2);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.healthName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.infraList {
+  padding: 4px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.infraRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.infraName {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
